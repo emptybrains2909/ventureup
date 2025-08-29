@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VentureUp - Pitch. Connect. Grow.</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Hero Section -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>VentureUp</h1>
+    <p>Pitch your ideas. Find investors. Gain mentorship. Turn vision into reality.</p>
+    <a href="#get-started" class="btn">Get Started</a>
+  </div>
+</header>
+
+<!-- Features Section -->
+<section class="highlights">
+  <h2>What You Can Do</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Pitch Ideas">
+      <h3>Pitch Ideas</h3>
+      <p>Create and share startup pitches with investors and mentors.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Investors">
+      <h3>Connect with Investors</h3>
+      <p>Reach a network of angel investors, VCs, and business leaders.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1596495578069-9c3d8d4f1c9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Mentorship">
+      <h3>Get Mentorship</h3>
+      <p>Learn from experienced entrepreneurs and industry professionals.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Pitch Tips">
+      <h3>How to Pitch</h3>
+      <p>Access resources and expert tips to craft the perfect pitch.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Auth Section -->
+<section id="get-started" class="auth">
+  <h2>Get Started</h2>
+  <p>Sign up or log in to pitch, invest, or mentor.</p>
+
+  <div class="auth-forms">
+    <div class="form-card">
+      <h3>Create Account</h3>
+      <input id="reg-name" type="text" placeholder="Full name">
+      <input id="reg-email" type="email" placeholder="Email">
+      <input id="reg-pass" type="password" placeholder="Password">
+      <button onclick="register()">Register</button>
+      <p id="reg-msg" class="msg"></p>
+    </div>
+
+    <div class="form-card">
+      <h3>Log in</h3>
+      <input id="login-email" type="email" placeholder="Email">
+      <input id="login-pass" type="password" placeholder="Password">
+      <button onclick="login()">Log in</button>
+      <p id="login-msg" class="msg"></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 VentureUp — Empowering Entrepreneurs & Investors</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

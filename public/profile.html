@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VentureUp - Dashboard</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body onload="loadProfile()">
+
+<div class="dashboard-header">
+  <div class="logo">VentureUp Dashboard</div>
+  <button class="btn-logout" onclick="logout()">Logout</button>
+</div>
+
+<div class="dashboard-container">
+  <div class="sidebar">
+    <img class="avatar" src="https://picsum.photos/100/100?grayscale" alt="Avatar">
+    <h3 id="username">Username</h3>
+    <p id="useremail">user@example.com</p>
+  </div>
+
+  <div class="dashboard-main">
+
+    <!-- Pitch Section -->
+    <div class="section">
+      <h2>Your Pitches</h2>
+      <div class="add-pitch">
+        <input id="new-pitch" type="text" placeholder="Add a new pitch">
+        <button onclick="addPitch()">Add</button>
+      </div>
+      <div id="pitch-list" class="card-grid"></div>
+    </div>
+
+    <!-- Mentors Section -->
+    <div class="section">
+      <h2>Mentors</h2>
+      <div id="mentor-list" class="card-grid"></div>
+    </div>
+
+    <!-- Pitch Tips Section -->
+    <div class="section">
+      <h2>Pitch Tips</h2>
+      <ul>
+        <li>Keep your pitch short and clear.</li>
+        <li>Highlight the problem and solution.</li>
+        <li>Show your market research and traction.</li>
+        <li>Demonstrate your team’s strengths.</li>
+        <li>Be confident and practice delivery.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
